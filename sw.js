@@ -1,16 +1,17 @@
-/* うちあじ サービスワーカー 版 1
+/* うちあじ サービスワーカー 版 2
    オフラインでも開けるように、アプリのファイルを保存しておく仕組み。
    消すキャッシュは「uchiaji-」で始まるものだけ（ほかのアプリのものは触らない）。 */
-const VERSION = '1';
+const VERSION = '2';
 const CACHE = 'uchiaji-v' + VERSION;
 const ASSETS = [
   './',
   './index.html',
-  './app.js?v=1',
-  './style.css?v=1',
-  './manifest.json?v=1',
-  './icon-192.png?v=1',
-  './icon-512.png?v=1'
+  './app.js?v=2',
+  './style.css?v=2',
+  './manifest.json?v=2',
+  './icon-192.png?v=2',
+  './icon-512.png?v=2',
+  './icon-maskable-512.png?v=2'
 ];
 
 self.addEventListener('install', e => {

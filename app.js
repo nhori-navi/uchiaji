@@ -1,7 +1,7 @@
-/* うちあじ — 家の料理の記録  版 1 */
+/* うちあじ — 家の料理の記録  版 2 */
 'use strict';
 
-const APP_VERSION = '1';
+const APP_VERSION = '2';
 const DB_NAME = 'uchiaji';           // IndexedDB の名前（ほかのアプリと分ける）
 const DB_VER = 1;
 const LS = {                          // localStorage のキーは必ず uchiaji_ で始める
@@ -969,7 +969,7 @@ async function start() {
     }
   } catch (e) {}
   if ('serviceWorker' in navigator) {
-    navigator.serviceWorker.register('./sw.js?v=1').catch(e => console.warn('SW', e));
+    navigator.serviceWorker.register('./sw.js?v=2').catch(e => console.warn('SW', e));
   }
   route();
 }
